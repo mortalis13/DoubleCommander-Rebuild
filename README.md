@@ -47,6 +47,10 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 ### [Original Releases](https://github.com/doublecmd/doublecmd/releases)
 
 ### [ 1.2.1 ]
+#### 1.2.1 - Rebuild 4
+- [x64](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/1.2.1-RB4/doublecmd-1.2.1-RB4-rebuild-x64.zip) **(14.5 MB)**
+- [x32](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/1.2.1-RB4/doublecmd-1.2.1-RB4-rebuild-x32.zip) **(13.8 MB)**
+
 #### 1.2.1 - Rebuild 3
 - [x64](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/1.2.1-RB3/doublecmd-1.2.1-RB3-rebuild-x64.zip) **(14.5 MB)**
 - [x32](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/1.2.1-RB3/doublecmd-1.2.1-RB3-rebuild-x32.zip) **(13.8 MB)**
@@ -108,6 +112,11 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 ---
 
 ## Changelog
+
+### 1.2.1 - Rebuild 4
+- removed static red font for hotkeys
+- checking connection before wfx plugin list operation
+- delete read-only files by default in wfx plugins
 
 ### 1.2.1 - Rebuild 3
 - viewer background colors are adaptive for light/dark themes

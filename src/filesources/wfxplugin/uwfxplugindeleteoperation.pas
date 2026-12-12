@@ -54,7 +54,7 @@ constructor TWfxPluginDeleteOperation.Create(aTargetFileSource: IFileSource;
 begin
   FSymLinkOption := fsooslNone;
   FSkipErrors := False;
-  FDeleteReadOnly := fsoogNone;
+  FDeleteReadOnly := fsoogYes;
   FFullFilesTreeToDelete := nil;
   FWfxPluginFileSource:= aTargetFileSource as IWfxPluginFileSource;
 

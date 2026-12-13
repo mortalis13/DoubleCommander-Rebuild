@@ -1,6 +1,6 @@
 # Double Commander [Rebuild]
 
-A custom build of the file manager [**Double Commander**](https://github.com/doublecmd/doublecmd).
+A custom build of the file manager [**Double Commander**](https://github.com/doublecmd/doublecmd)
 
 ## Changes
 
@@ -22,9 +22,9 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 - `cm_FlatView` - parameter `FoldersOnly` to flatten only folders
 
 ### Other
-- added info to the operations dialogs, with the format "Current: [processed_file_size/total_file_size] :: Total: [all_processed_size/all_total_size]"
+- added info to the operations dialogs, with the format `Current: [processed_file_size/total_file_size] :: Total: [all_processed_size/all_total_size]`
 - fast scroll lists with `Ctrl+PageUp/PageDown`
-- the **..** item does not appear in the grid (except for the empty folders)
+- the `..` item does not appear in the grid (except for the empty folders)
 - new column in the file grid to show the stats for each folder (number of folders and files)
 - independent stats dialog with the **Copy** button
 - draw numbers for drive buttons
@@ -38,9 +38,7 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 - when executing go-to-parent command in a drive root (left arrow), the first item is selected (home key trigger)
 - quick search/filter is resetting the default options when the search form is shown
 - delete dialog for WFX plugins (like FTP, ADB) is not blocking the UI during the operation
-- quick search allows to ignore some characters at the beginning, such as "\_-.!#$..."
-
----
+- quick search allows to ignore some characters at the beginning, such as `\_-.!#$` etc.
 
 ## Download
 
@@ -109,14 +107,12 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 - [x64](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/0.8.0-r7623/doublecmd-0.8.0-7623-rebuild-x64.zip) **(24.2 MB)**
 - [x32](https://github.com/mortalis13/DoubleCommander-Rebuild/releases/download/0.8.0-r7623/doublecmd-0.8.0-7623-rebuild-x32.zip) **(23.2 MB)**
 
----
-
 ## Changelog
 
 ### 1.2.1 - Rebuild 4
 - removed static red font for hotkeys
-- checking connection before wfx plugin list operation
-- delete read-only files by default in wfx plugins
+- checking connection before WFX plugin list operation
+- delete read-only files by default in WFX plugins
 
 ### 1.2.1 - Rebuild 3
 - viewer background colors are adaptive for light/dark themes
@@ -134,7 +130,7 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 - use code view by default in viewer
 
 ### 1.2.1 - Rebuild 1
-- adaptation for dev version 2025 (next items rename with arrows)
+- adaptation for dev version 2025 (in rename mode arrows switch to next/prev items)
 - using built-in separator param to copy paths
 - command for creating files (cm_CreateFile)
 - copying folders only skips recursive tree building
@@ -145,7 +141,7 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 
 ### 1.2.0 - Rebuild 1
 - adaptation for dev version 2023 (dark mode)
-- fixed unicode chars showing as ? in title bar in dark mode
+- fixed Unicode chars showing as ? in title bar in dark mode
 - fixed viewer scaling for multiple monitors
 
 ### 1.1.0 - Rebuild 5
@@ -177,10 +173,9 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
   - folder stats column
   - fast scroll
   - copy folders only
-  - copy paths with unix separator
+  - copy paths with Unix separator
   - rename files in external editor
   - create multiple folders
-
 
 ## Notes
 
@@ -190,7 +185,6 @@ A custom build of the file manager [**Double Commander**](https://github.com/dou
 To use command aliases, create a file **aliases.txt** in the Double Commander profile folder and add text with the format **`[alias] [command]`**.  
 For example, **`dd cd C:\Users\Me\Documents`**.  
 Then enter the alias in the **command line** within Double Commander and press Enter to execute the command.
-
 
 ## Build
 
